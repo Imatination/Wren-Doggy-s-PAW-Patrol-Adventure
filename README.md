@@ -17,8 +17,7 @@ To play on your own computer, just double-click `index.html`. The first load tak
 | Look | Mouse (click to lock) | Right stick | Drag on the right side |
 | Jump / fly up / vehicle jump (mash to get up faster after a tumble) | Space | Bottom button (✕ / B / A) | ⬆️ |
 | Dive-slide | Press Jump again in the air | Press Jump again in the air | Tap ⬆️ again in the air |
-| Punch / use | E or left click | Right button (○ / A on Switch) | ✋ |
-| Pup Pack (mash it!) | Q or right click | Left button (□ / Y on Switch) or R1 | ⭐ |
+| Action: hit, Pup Pack or use (it picks whatever fits what is close; hold it for sprays and Tracker's rope) | E, Q or either mouse button | Right or left face button, or R1 | ⭐ |
 | Vehicle (get in / out / call yours) | F | Top button (△ / X on Switch) or L1 | 🚗 |
 | Switch character | Tab, Z / X | D-pad left / right | 🐶 |
 | Map & warp | M | Share / − | 🗺️ |
@@ -39,3 +38,5 @@ Treat gates: the bridge needs 10 🦴, Snowy Lodge 20 🦴, Super Fun Park 30 �
 - `share.png` – link preview picture
 
 Made for fun at home; PAW Patrol and the other characters belong to their owners.
+
+Boost pads (orange arrows) are all over the map, especially in front of ramps. Every 100 treats gives **SUPER TREAT POWER**: 30 seconds of rainbow invincibility and extra speed that knocks out any enemy you touch.
