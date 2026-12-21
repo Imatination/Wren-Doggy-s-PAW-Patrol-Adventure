@@ -39,4 +39,4 @@ Treat gates: the bridge needs 10 🦴, Snowy Lodge 20 🦴, Super Fun Park 30 �
 
 Made for fun at home; PAW Patrol and the other characters belong to their owners.
 
-Boost pads (orange arrows) are all over the map, especially in front of ramps. Every 100 treats gives **SUPER TREAT POWER**: 30 seconds of rainbow invincibility and extra speed that knocks out any enemy you touch.
+Boost pads (round orange pads) are all over the map, especially in front of ramps: touch one from any direction to zoom off the way you're going. Every 100 treats gives **SUPER TREAT POWER**: 30 seconds of rainbow invincibility and extra speed that knocks out any enemy you touch.
