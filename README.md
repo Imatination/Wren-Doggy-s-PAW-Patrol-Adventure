@@ -17,7 +17,7 @@ To play on your own computer, just double-click `index.html`. The first load tak
 | Look | Mouse (click to lock) | Right stick | Drag on the right side |
 | Jump / fly up / vehicle jump (mash to get up faster after a tumble) | Space | Bottom button (✕ / B / A) | ⬆️ |
 | Dive-slide | Press Jump again in the air | Press Jump again in the air | Tap ⬆️ again in the air |
-| Action: hit, Pup Pack or use (it picks whatever fits what is close; hold it for sprays and Tracker's rope) | E, Q or either mouse button | Right or left face button, or R1 | ⭐ |
+| Action: use things close by, otherwise Pup Pack power (pups, Moana, Elsa, Anna, Stitch) or punch (Wren, Ryder, Maui, SpongeBob); hold it for sprays and Tracker's rope | E, Q or either mouse button | Right or left face button, or R1 | ⭐ |
 | Vehicle (get in / out / call yours) | F | Top button (△ / X on Switch) or L1 | 🚗 |
 | Switch character | Tab, Z / X | D-pad left / right | 🐶 |
 | Map & warp | M | Share / − | 🗺️ |
