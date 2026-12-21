@@ -32,7 +32,7 @@ Bedtime → the icy slide → crash at the Tower → meet Doggy → Mayor Humdin
 
 Once you've found all six of those secret friends, even more appear: Elsa and Anna on the snowy peaks, Stitch clinging to a skyscraper in Adventure City, and SpongeBob on a little island far out at sea (his pals will push you away, so punch your way through!). Flying characters glide down when you let go of Jump.
 
-Treat gates: the bridge needs 10 🦴, Snowy Lodge 20 🦴, Super Fun Park 30 🦴. Progress is saved in the browser. **Pause → Title screen → New game** starts over.
+Treat gates: the bridge needs 10 🦴, Snowy Lodge 20 🦴, Super Fun Park 30 🦴. Progress is saved in the browser. **⚙️ Settings → New game** starts over.
 
 ## Files
 - `index.html` – the whole game in one file
