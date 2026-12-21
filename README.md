@@ -30,7 +30,7 @@ Each player uses their own device. On the first device press **2 Players → Sta
 ## Story
 Bedtime → the icy slide → crash at the Tower → meet Doggy → Mayor Humdinger kidnaps Doggy → find Ryder, Zuma, Rubble, Rocky, Marshall, Chase, Everest (on a rooftop in Adventure City) and Skye (on the city streets) → only Everest's Snowcat can get past Humdinger's snowballs, so climb the mountain in Everest's Snowcat → boss fight → secret friends (Tracker, Liberty, Robo-Dog, Rex, Maui, Moana) appear around the island. After that, Mayor Humdinger and his kitties are back on the mountain top every time you warp.
 
-Once Moana or Maui joins, even more secret friends appear, but only Moana or Maui can see their light beams: Elsa and Anna on the snowy peaks, and SpongeBob on a little island far out at sea (his pals will push you away, so punch your way through!). Flying characters glide down when you let go of Jump.
+Once you've found all six of those secret friends, even more appear: Elsa and Anna on the snowy peaks, Stitch clinging to a skyscraper in Adventure City, and SpongeBob on a little island far out at sea (his pals will push you away, so punch your way through!). Flying characters glide down when you let go of Jump.
 
 Treat gates: the bridge needs 10 🦴, Snowy Lodge 20 🦴, Super Fun Park 30 🦴. Progress is saved in the browser. **Pause → Title screen → New game** starts over.
 
