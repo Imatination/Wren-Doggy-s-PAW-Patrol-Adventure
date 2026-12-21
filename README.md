@@ -13,13 +13,13 @@ To play on your own computer, just double-click `index.html`. The first load tak
 | Action | Keyboard & mouse | Controller (PS4 / Switch / Xbox) | Touch |
 |---|---|---|---|
 | Move (walks) | WASD / arrows | Left stick | Drag on the left side |
-| Run / vehicle boost | Hold Shift | Hold L2 / ZL or R2 / ZR, or click the left stick | Push the stick all the way, or hold 🏃 |
+| Run / vehicle boost | Hold Shift | Hold L2 / ZL or R2 / ZR, or click the left stick | Double-tap the stick and keep holding |
 | Look | Mouse (click to lock) | Right stick | Drag on the right side |
 | Jump / fly up / vehicle jump (mash to get up faster after a tumble) | Space | Bottom button (✕ / B / A) | ⬆️ |
-| Dive-slide / fly down | C | Right button (○ / A / B) | ⤵️ |
-| Punch / use | E or left click | Left button (□ / Y / X) | ✋ |
-| Pup Pack (mash it!) | Q or right click | Top button (△ / X / Y) or R1 | ⭐ |
-| Vehicle (get in / out / call yours) | F | L1 / L | 🚗 |
+| Dive-slide | Press Jump again in the air | Press Jump again in the air | Tap ⬆️ again in the air |
+| Punch / use | E or left click | Right button (○ / A on Switch) | ✋ |
+| Pup Pack (mash it!) | Q or right click | Left button (□ / Y on Switch) or R1 | ⭐ |
+| Vehicle (get in / out / call yours) | F | Top button (△ / X on Switch) or L1 | 🚗 |
 | Switch character | Tab, Z / X | D-pad left / right | 🐶 |
 | Map & warp | M | Share / − | 🗺️ |
 | Pause / skip cutscene | Esc | Options / + | ⏸️ / Skip |
@@ -28,7 +28,9 @@ To play on your own computer, just double-click `index.html`. The first load tak
 Each player uses their own device. On the first device press **2 Players → Start a game** and read out the 4-letter code. On the second device press **2 Players**, type the code and press **Join**. Connection uses the free PeerJS service, so both devices need internet.
 
 ## Story
-Bedtime → the icy slide → crash at the Tower → meet Doggy → Mayor Humdinger kidnaps Doggy → find Ryder, Zuma, Rubble, Rocky, Marshall, Chase, Everest (on a rooftop in Adventure City) and Skye (on the city streets) → only Everest's Snowcat can get past Humdinger's snowballs, so climb the mountain in Everest's Snowcat → boss fight → secret friends (Tracker, Liberty, Robo-Dog, Rex, Maui, Moana) appear around the island.
+Bedtime → the icy slide → crash at the Tower → meet Doggy → Mayor Humdinger kidnaps Doggy → find Ryder, Zuma, Rubble, Rocky, Marshall, Chase, Everest (on a rooftop in Adventure City) and Skye (on the city streets) → only Everest's Snowcat can get past Humdinger's snowballs, so climb the mountain in Everest's Snowcat → boss fight → secret friends (Tracker, Liberty, Robo-Dog, Rex, Maui, Moana) appear around the island. After that, Mayor Humdinger and his kitties are back on the mountain top every time you warp.
+
+Once Moana or Maui joins, even more secret friends appear, but only Moana or Maui can see their light beams: Elsa and Anna on the snowy peaks, and SpongeBob on a little island far out at sea (his pals will push you away, so punch your way through!). Flying characters glide down when you let go of Jump.
 
 Treat gates: the bridge needs 10 🦴, Snowy Lodge 20 🦴, Super Fun Park 30 🦴. Progress is saved in the browser. **Pause → Title screen → New game** starts over.
 
