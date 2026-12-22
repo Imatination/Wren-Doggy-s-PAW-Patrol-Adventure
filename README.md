@@ -17,11 +17,11 @@ To play on your own computer, just double-click `index.html`. The first load tak
 | Look | Mouse (click to lock) | Right stick | Drag on the right side |
 | Jump / fly up / vehicle jump (mash to get up faster after a tumble) | Space | Bottom button (✕ / B / A) | ⬆️ |
 | Dive-slide | Press Jump again in the air | Press Jump again in the air | Tap ⬆️ again in the air |
-| Action: use things close by, otherwise Pup Pack power (pups, Moana, Elsa, Anna, Stitch) or punch (Wren, Ryder, Maui, SpongeBob); hold it for sprays and Tracker's rope | E, Q or either mouse button | Right or left face button, or R1 | ⭐ |
+| Action: humans punch, pups use their Pup Pack (Moana, Elsa, Anna and Stitch use their special powers); next to something you can use, like the Tower door, it uses that instead. Hold it for sprays and Tracker's rope | E, Q or either mouse button | Right or left face button, or R1 | ⭐ |
 | Vehicle (get in / out / call yours) | F | Top button (△ / X on Switch) or L1 | 🚗 |
 | Switch character | Tab, Z / X | D-pad left / right | 🐶 |
 | Map & warp | M | Share / − | 🗺️ |
-| Pause / skip cutscene | Esc | Options / + | ⏸️ / Skip |
+| Pause (shows what to do next) / skip cutscene | Esc | Options / + | ⏸️ / Skip |
 
 ## Two players
 Each player uses their own device. On the first device press **2 Players → Start a game** and read out the 4-letter code. On the second device press **2 Players**, type the code and press **Join**. Connection uses the free PeerJS service, so both devices need internet.
