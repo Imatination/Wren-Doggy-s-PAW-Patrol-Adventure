@@ -13,7 +13,7 @@ To play on your own computer, just double-click `index.html`. The first load tak
 | Action | Keyboard & mouse | Controller (PS4 / Switch / Xbox) | Touch |
 |---|---|---|---|
 | Move (walks) | WASD / arrows | Left stick | Drag on the left side |
-| Run / vehicle boost | Hold Shift | Hold L2 / ZL or R2 / ZR, or click the left stick | Double-tap the stick and keep holding |
+| Run / vehicle boost | Hold Shift | Hold L2 / ZL or R2 / ZR, or click the left stick | Push the stick all the way out (it turns orange) |
 | Look | Mouse (click to lock) | Right stick | Drag on the right side |
 | Jump / fly up / vehicle jump (mash to get up faster after a tumble) | Space | Bottom button (✕ / B / A) | ⬆️ |
 | Dive-slide | Press Jump again in the air | Press Jump again in the air | Tap ⬆️ again in the air |
@@ -23,13 +23,34 @@ To play on your own computer, just double-click `index.html`. The first load tak
 | Map & warp | M | Share / − | 🗺️ |
 | Pause (shows what to do next) / skip cutscene | Esc | Options / + | ⏸️ / Skip |
 
-## Two players
-Each player uses their own device. On the first device press **2 Players → Start a game** and read out the 4-letter code. On the second device press **2 Players**, type the code and press **Join**. Connection uses the free PeerJS service, so both devices need internet.
+## Up to 4 players
+Each player uses their own device. On the first device press **2-4 Players → Start a game** and read out the 4-letter code. Everyone else presses **2-4 Players**, types the code and presses **Join**. Player 1 presses **Start** when ready, and friends can still join later (the code is on the pause screen). Connection uses the free PeerJS service, so every device needs internet, and every device must be running this same version of the game.
+
+Every vehicle seats 4. Stand next to a friend's vehicle and press the vehicle button (it shows a picture of that vehicle) to hitch a ride.
+
+## Followers
+When one person is playing, the last 3 characters you picked follow along. Get in a vehicle and wait 3 seconds and they hop in with you; drive off sooner and they follow in their own vehicles, and get out when you do. They also bop bad guys to keep them busy, but knocking them out is up to you. They stay home when more than one person is playing.
+
+**Neighbors ride too:** sit still in a vehicle for 3 seconds and people close by hop into any free seats. They get out when you do.
 
 ## Story
-Bedtime → the icy slide → crash at the Tower → meet Doggy → Mayor Humdinger kidnaps Doggy → find Ryder, Zuma, Rubble, Rocky, Marshall, Chase, Everest (on a rooftop in Adventure City) and Skye (on the city streets) → only Everest's Snowcat can get past Humdinger's snowballs, so climb the mountain in Everest's Snowcat → boss fight → secret friends (Tracker, Liberty, Robo-Dog, Rex, Maui, Moana) appear around the island. After that, Mayor Humdinger and his kitties are back on the mountain top every time you warp.
+Bedtime → the icy slide → crash at the Tower → meet Doggy → explore as long as you like (you can already find characters with Doggy) → go inside the Tower, where Ryder is waiting → slide down the Tower's big slide into Wren's vehicle → Mayor Humdinger kidnaps Doggy → find Zuma, Rubble, Rocky, Marshall, Chase, Everest (on a rooftop in Adventure City) and Skye (on the city streets, any time) → only Everest's Snowcat can get past Humdinger's snowballs, so climb the mountain in Everest's Snowcat → boss fight → secret friends (Tracker, Liberty, Robo-Dog, Rex, Maui, Moana) appear around the island. Rex is always with the dinosaurs on Dino Island. After that, Mayor Humdinger and his kitties are back on the mountain top every time you warp.
 
 Once you've found all six of those secret friends, even more appear: Elsa and Anna on the snowy peaks, Stitch clinging to a skyscraper in Adventure City, and SpongeBob on a little island far out at sea (his pals will push you away, so punch your way through!). Flying characters glide down when you let go of Jump.
+
+**Coral** is a secret merpup who swims far out at sea any time after Doggy is taken. Grab a boat and catch her! She dives when you get close and slows down when she is tired.
+
+Leaving the Tower always takes you down its slide and into your own vehicle. The little orange slide by the tree works too: climb the stumps.
+
+**Dino Island** is far out at sea, on the opposite side from the pier. Go by boat, by air or with the map: palm trees, T-rexes, pterodactyls, a nest, giant bones and a volcano that throws you into the sky.
+
+**Town hall fountain:** the whole fountain is a round ramp. Drive up it fast from any side and fly over the top.
+
+**Doggy's rocket:** press Action to blast off, steer with the stick, hold Jump to climb, let go to swoop down, and press Action again for a boost (up to 5).
+
+**City Tower Slide:** at the far end of the big road in Adventure City. Go through a door (on foot or driving) to zoom down the slide onto a road full of boost pads.
+
+Inside the Tower, use the big screen to park all six PAW Patrol vehicles in their own colored spots around the Tower. At the port you can ride the Flounder, the small boats, Wally and the whale.
 
 Treat gates: the bridge needs 10 🦴, Snowy Lodge 20 🦴, Super Fun Park 30 🦴. Progress is saved in the browser. **⚙️ Settings → New game** starts over.
 
